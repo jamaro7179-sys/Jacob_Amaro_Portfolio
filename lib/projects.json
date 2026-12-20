@@ -7,6 +7,13 @@
         "description": "We created an interactive page where the user can explore chords and chord progressions, and see what songs and genres they're used in."
     },
     {
+        "title": "MDS Class DSC256: Steam Genre Recommender System",
+        "year": 2026,
+        "url": "https://github.com/yahoyoungho/DSC256_Assignment2",
+        "videoUrl": "https://youtu.be/39-gfpBnvhs",
+        "description": "This is a project for DSC256, where our group developed a game genre recommender system for Steam users."
+    },
+    {
       "title": "MDS Class DSC209R Project 2: Persuasive or Deceptive Visualization?",
       "year": 2026,
       "url": "projects/Project_2_Content/Project2.html",
@@ -23,12 +30,5 @@
         "year": 2026,
         "url": "https://jamaro7179-sys.github.io/wheelie_watching/",
         "description": "This is a project for DSC209R, where I created a visualization of bicycle traffic through Boston, MA."
-    },
-    {
-        "title": "MDS Class DSC256: Steam Genre Recommender System",
-        "year": 2026,
-        "url": "https://github.com/yahoyoungho/DSC256_Assignment2",
-        "videoUrl": "https://youtu.be/39-gfpBnvhs",
-        "description": "This is a project for DSC256, where our group developed a game genre recommender system for Steam users."
     }
 ]
