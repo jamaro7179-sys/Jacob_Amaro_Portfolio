@@ -3,7 +3,6 @@
         "title": "MDS DSC209R: Chords Explorer",
         "year": 2026,
         "url": "https://yahoyoungho.github.io/Chords-Explorer/Erik/v3_sound/",
-        "image": "https://vis-society.github.io/labs/2/images/empty.svg",
         "videoUrl": "https://youtu.be/NRR26-pqFBY",
         "description": "We created an interactive page where the user can explore chords and chord progressions, and see what songs and genres they're used in."
     },
@@ -11,28 +10,25 @@
       "title": "MDS Class DSC209R Project 2: Persuasive or Deceptive Visualization?",
       "year": 2026,
       "url": "projects/Project_2_Content/Project2.html",
-      "image": "https://vis-society.github.io/labs/2/images/empty.svg",
       "description": "This is Project 2 for DSC209R, where I create and analyze two visualizations to determine if they are persuasive or deceptive."
     },
     {
         "title": "MDS Class DSC209R Project 3: D3 Mapgraph of CO2 Emissions by Country",
         "year": 2026,
         "url": "projects/Project_3_d3_mapgraph/emissions-map.html",
-        "image": "https://vis-society.github.io/labs/2/images/empty.svg",
         "description": "This is Project 3 for DSC209R, where my team and I created a D3 Mapgraph of CO2 Emissions by Country."
      },
     {
         "title": "MDS Class DSC209R:🚴🏼‍♀️ Wheelie Watching",
         "year": 2026,
         "url": "projects/wheelie_watching/index.html",
-        "image": "https://vis-society.github.io/labs/2/images/empty.svg",
         "description": "This is a project for DSC209R, where I created a visualization of bicycle traffic through Boston, MA."
     },
     {
         "title": "MDS Class DSC256: Steam Genre Recommender System",
         "year": 2026,
         "url": "https://github.com/yahoyoungho/DSC256_Assignment2",
-        "image": "https://vis-society.github.io/labs/2/images/empty.svg",
+        //"image": "https://vis-society.github.io/labs/2/images/empty.svg",
         "videoUrl": "https://youtu.be/39-gfpBnvhs",
         "description": "This is a project for DSC256, where our group developed a game genre recommender system for Steam users."
     }
