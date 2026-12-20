@@ -28,7 +28,6 @@
         "title": "MDS Class DSC256: Steam Genre Recommender System",
         "year": 2026,
         "url": "https://github.com/yahoyoungho/DSC256_Assignment2",
-        //"image": "https://vis-society.github.io/labs/2/images/empty.svg",
         "videoUrl": "https://youtu.be/39-gfpBnvhs",
         "description": "This is a project for DSC256, where our group developed a game genre recommender system for Steam users."
     }

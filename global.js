@@ -112,7 +112,7 @@ export function renderProjects(project, containerElement, headingLevel = 'h2')
        // seems to be the best approach for this assignment, adding headingLevel
       article.innerHTML = `
           <${headingLevel}>${p.url ? `<a href="${p.url.startsWith('http') ? p.url : BASE_PATH + p.url}">${p.title}</a>` : p.title}</${headingLevel}>
-          <img src="${p.image}" alt="${p.title}">
+          <!-- <img src="${p.image}" alt="${p.title}"> -->
           <div>
             <p>${p.description}</p>
             ${p.videoUrl ? `<p><a href="${p.videoUrl}" target="_blank" rel="noopener noreferrer">Watch video</a></p>` : ''}
