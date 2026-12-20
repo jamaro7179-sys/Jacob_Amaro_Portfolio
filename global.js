@@ -31,7 +31,7 @@ document.body.prepend(nav);
 const BASE_PATH =
   location.hostname === 'localhost' || location.hostname === '127.0.0.1'
     ? '/' // Local server
-    : '/DSC209R_portfolio_lab1/'; // GitHub Pages repo name
+    : '/Jacob_Amaro_Portfolio/'; // GitHub Pages repo name
 
 
 for (let p of pages) {
